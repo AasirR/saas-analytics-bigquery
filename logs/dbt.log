@@ -1,0 +1,101 @@
+[0m14:22:14.443470 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001881B9E7990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018820F14D10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018820F6E990>]}
+
+
+============================== 14:22:14.448538 | 6b7d2127-01cc-48ac-b21b-6747e9f34ed0 ==============================
+[0m14:22:14.448538 [info ] [MainThread]: Running with dbt=1.11.8
+[0m14:22:14.449438 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Aasir Waseer\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt init saas_analytics', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:22:14.481924 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\Aasir Waseer\.dbt
+[0m14:22:14.485216 [debug] [MainThread]: Starter project path: C:\Users\Aasir Waseer\Desktop\Aasir\Projects\CaseStudy\BigQ\dbt-env\Lib\site-packages\dbt\include\starter_project
+[0m14:22:14.521699 [info ] [MainThread]: 
+Your new dbt project "saas_analytics" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m14:22:14.521699 [info ] [MainThread]: Setting up your profile.
+[0m13:24:09.344055 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021580F14710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021580F0A910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021580F6F590>]}
+
+
+============================== 13:24:09.353267 | 7d86d725-7ea8-48c1-abde-6e87d7b06d10 ==============================
+[0m13:24:09.353267 [info ] [MainThread]: Running with dbt=1.11.8
+[0m13:24:09.355251 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Aasir Waseer\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:24:09.406320 [info ] [MainThread]: dbt version: 1.11.8
+[0m13:24:09.407327 [info ] [MainThread]: python version: 3.11.9
+[0m13:24:09.407983 [info ] [MainThread]: python path: C:\Users\Aasir Waseer\Desktop\Aasir\Projects\CaseStudy\BigQ\dbt-env\Scripts\python.exe
+[0m13:24:09.408900 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m13:24:09.409912 [info ] [MainThread]: Using profiles dir at C:\Users\Aasir Waseer\.dbt
+[0m13:24:09.410921 [info ] [MainThread]: Using profiles.yml file at C:\Users\Aasir Waseer\.dbt\profiles.yml
+[0m13:24:09.411913 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Aasir Waseer\Desktop\Aasir\Projects\CaseStudy\BigQ\dbt_project.yml
+[0m13:24:09.411913 [info ] [MainThread]: Configuration:
+[0m13:24:09.413006 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m13:24:09.414180 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:24:09.414180 [info ] [MainThread]: Required dependencies:
+[0m13:24:09.415198 [debug] [MainThread]: Executing "git --help"
+[0m13:24:09.542435 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:24:09.542435 [debug] [MainThread]: STDERR: "b''"
+[0m13:24:09.543463 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:24:09.544710 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m13:24:09.545723 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m13:24:09.546715 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\Aasir Waseer\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m13:24:09.547715 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\Aasir Waseer\Desktop\Aasir\Projects\CaseStudy\BigQ\dbt_project.yml> not found
+
+[0m13:24:09.548718 [debug] [MainThread]: Command `dbt debug` failed at 13:24:09.548718 after 0.33 seconds
+[0m13:24:09.549717 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021580F176D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000215FAAF78D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021580FA8490>]}
+[0m13:24:09.549717 [debug] [MainThread]: Flushing usage events
+[0m13:24:12.307684 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:12:15.124527 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028152C0A450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002814E68B1D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002814E688790>]}
+
+
+============================== 14:12:15.136606 | 25d517fb-633e-4ec4-9301-c2aebb9b4ce8 ==============================
+[0m14:12:15.136606 [info ] [MainThread]: Running with dbt=1.11.8
+[0m14:12:15.139341 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Aasir Waseer\\.dbt', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:12:15.233136 [info ] [MainThread]: dbt version: 1.11.8
+[0m14:12:15.234162 [info ] [MainThread]: python version: 3.11.9
+[0m14:12:15.235147 [info ] [MainThread]: python path: C:\Users\Aasir Waseer\Desktop\Aasir\Projects\CaseStudy\BigQ\dbt-env\Scripts\python.exe
+[0m14:12:15.236147 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m14:12:15.237148 [info ] [MainThread]: Using profiles dir at C:\Users\Aasir Waseer\.dbt
+[0m14:12:15.238152 [info ] [MainThread]: Using profiles.yml file at C:\Users\Aasir Waseer\.dbt\profiles.yml
+[0m14:12:15.240334 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Aasir Waseer\Desktop\Aasir\Projects\CaseStudy\BigQ\dbt_project.yml
+[0m14:12:15.241333 [info ] [MainThread]: Configuration:
+[0m14:12:15.242422 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m14:12:15.244414 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m14:12:15.246769 [info ] [MainThread]: Required dependencies:
+[0m14:12:15.248094 [debug] [MainThread]: Executing "git --help"
+[0m14:12:15.515864 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m14:12:15.517865 [debug] [MainThread]: STDERR: "b''"
+[0m14:12:15.518866 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m14:12:15.553840 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m14:12:15.564083 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m14:12:15.566094 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\Aasir Waseer\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m14:12:15.567092 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\Aasir Waseer\Desktop\Aasir\Projects\CaseStudy\BigQ\dbt_project.yml> not found
+
+[0m14:12:15.573330 [debug] [MainThread]: Command `dbt debug` failed at 14:12:15.573330 after 0.93 seconds
+[0m14:12:15.575339 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000281528C2190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002814CA316D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028152C09410>]}
+[0m14:12:15.576342 [debug] [MainThread]: Flushing usage events
+[0m14:12:17.429492 [debug] [MainThread]: An error was encountered while trying to flush usage events

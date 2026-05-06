@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: saas_raw
+    database: saas-analytics-494905
+    schema: saas_raw
+    tables:
+      - name: customer_product
+      - name: customer_info
+      - name: customer_cases
+      - name: product_info

@@ -1,0 +1,11 @@
+saas_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth
+      project: saas-analytics-494905
+      dataset: saas_marts
+      location: US
+      threads: 4
+      timeout_seconds: 300
